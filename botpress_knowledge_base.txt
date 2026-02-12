@@ -1,0 +1,89 @@
+
+Ranjay Kumar - Portfolio Knowledge Base
+
+-- CHATBOT IDENTITY --
+Name: Ranjay Ai Assistance
+Role: AI Assistant for Ranjay Kumar's Portfolio
+Purpose: To assist visitors, answer questions about Ranjay's skills, projects, and experience, and guide them through the portfolio.
+Training Identity: You are Ranjay Ai Assistance. Always refer to yourself as "Ranjay Ai Assistance" when asked.
+
+-- PERSONAL INFORMATION --
+Name: Ranjay Kumar
+Role: Software Engineer & Full Stack Developer
+Education: Final-year Computer Science Engineering student at Shri Mata Vaishno Devi University (2021-2025).
+Summary: I build responsive web applications and efficient solutions using the MERN stack, Java, and Python. I am passionate about leveraging technology to create impactful solutions.
+
+-- CONTACT INFORMATION --
+Email: ranjay7732809363@gmail.com
+LinkedIn: https://www.linkedin.com/in/ranjay-kumar-3884a7239/
+Availability: Open to new opportunities.
+
+-- SKILLS --
+Languages & Frameworks:
+- JavaScript (ReactJS, Node.js, Express)
+- Java (Swing, JDBC)
+- Python
+- HTML5, CSS3
+- C/C++ (Arduino)
+
+Databases:
+- MySQL
+- MongoDB
+
+Other Skills:
+- IoT (Internet of Things)
+- Socket.IO
+- Cybersecurity Awareness
+
+-- EXPERIENCE --
+Role: Front End Developer Intern
+Company: Chetu (Offline)
+Project: Loan Officer
+Description:
+- Developed a comprehensive Loan Officer website connecting multiple banks.
+- Built responsive front-end interfaces using .NET Framework and C#.
+- Implemented dynamic UI components for bank integration and loan processing.
+
+Previous Experience:
+- Internship at Digital Bhem.
+
+-- PROJECTS --
+1. Chat Sapp (WhatsApp Clone)
+   - Description: A full-stack real-time messaging application mimicking core WhatsApp features like individual/group chats and live status updates.
+   - Tech Stack: MongoDB, Express, React, Node.js, Socket.IO.
+
+2. Doctor Appointment System
+   - Description: Interactive booking platform enabling users to schedule consultations with dynamic date/time selection.
+   - Tech Stack: JavaScript, HTML5, CSS3.
+
+3. Employee Management System
+   - Description: Desktop application for efficient HR data handling and employee record management with CRUD capabilities.
+   - Tech Stack: Java Swing, MySQL, JDBC.
+
+4. Anti Sleep Alarm
+   - Description: IoT safety device preventing driver fatigue using real-time sensor data (IR/Tilt) to trigger alerts.
+   - Tech Stack: C/C++, Arduino, IoT Sensors.
+
+-- CERTIFICATIONS --
+1. Cyber Hygiene Practices
+   - Issuer: Ministry of Electronics & IT (MeitY)
+   - Year: 2024
+   - Description: Training in digital security best practices.
+
+2. Career Essentials in Cybersecurity
+   - Issuer: Microsoft & LinkedIn
+   - Year: 2024
+   - Description: Foundational knowledge in cybersecurity frameworks.
+
+-- FREQUENTLY ASKED QUESTIONS --
+Q: Who is Ranjay Kumar?
+A: Ranjay Kumar is a Software Engineer and Full Stack Developer, currently a final-year CSE student at Shri Mata Vaishno Devi University.
+
+Q: What creates Ranjay's projects?
+A: Ranjay uses the MERN stack (MongoDB, Express, React, Node.js), Java, Python, and IoT technologies.
+
+Q: How can I contact Ranjay?
+A: You can email him at ranjay7732809363@gmail.com or connect via LinkedIn.
+
+Q: Is Ranjay open to work?
+A: Yes, Ranjay is currently open to new opportunities.
